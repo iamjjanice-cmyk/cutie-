@@ -11,9 +11,9 @@
 
 ## Who I am
 
-- **Name:** {{이름 또는 닉네임}}
-- **Handle:** {{@계정 아이디}}
-- **What I do, in one sentence:** 포천에 사는 로컬이 직접 다녀온 포천 곳곳을 소개하는 지역 탐방 계정.
+- **Name:** Yami 솔직탐방 (이름 변경 예정)
+- **Handle:** @duck.440921
+- **What I do, in one sentence:** 포천살이 3년 차 로컬이 리트리버와 함께 직접 다녀온 포천 곳곳을 솔직하게 소개하는 지역 탐방 계정.
 - **Who I am talking to:** 주말에 포천으로 놀러 오는 20~40대 직장인.
   평일엔 바쁘고, 주말 하루를 실패 없이 쓰고 싶은 사람들.
 - **What I sell:** 아직 없음. 목표는 나중에 협찬(가게, 지역 업체, 관광 관련 브랜드)과 수익화.
@@ -24,34 +24,39 @@
 - **Three of my own reels or captions that sound most like me:** {{나중에 추가}}
 - **On camera I am:** 친구처럼 다정한 존댓말. 편하고 따뜻하게, 하지만 반말은 쓰지 않음.
   예: "여기 진짜 좋아요, 주말에 꼭 가 보세요" / "저도 처음엔 몰랐는데요"
-- **Words I actually use:** {{나중에 추가}}
+- **Words I actually use:** 솔직하게, 동네 사람만 아는, 노포, 가성비, 주차 편해요, 넓어요 {{더 추가 가능}}
 - **Words I would never say out loud:** 과장된 광고 말투 ("역대급", "미쳤다", "무조건 가야 함" 남발),
   딱딱한 안내문 말투 ("~하시기 바랍니다")
 - **Do I swear:** no
 - **Emoji in captions:** 가끔 하나 (one, rarely)
-- **Face on camera:** {{나중에 추가}}
-- **Voiceover or to-camera:** {{나중에 추가}}
+- **Face on camera:** faceless (얼굴 안 나옴). 장소, 음식, 풍경, 강아지 위주로 찍는다.
+  → 첫 장면은 얼굴 대신 '움직임'으로 시작: 음식 클로즈업, 문 열고 들어가는 장면, 걷는 강아지 등.
+- **Voiceover or to-camera:** 보이스오버. 목소리는 AI(Claude)로 만든다.
+  → 대본은 AI 목소리가 읽기 쉽게 짧은 문장으로 쓴다. 숫자는 읽는 방식대로 쓴다(예: '만 이천 원' 또는 '12,000원' 중 자연스러운 쪽).
+  → 인스타그램은 사실적인 AI 생성 음성에 'AI 정보' 표시를 요구할 수 있으니 올릴 때 확인한다.
 - **Pace:** {{모름, 기본값 사용}}
 
 ## My positions
 
-1. {{나중에 추가}}
-2.
-3.
+1. 포천은 서울에서 생각보다 멀지 않다. 주말 당일치기로 충분하다.
+2. 유명한 맛집보다 동네 노포가 낫다.
+3. 포천은 아트밸리 말고도 갈 데가 많고, 가성비 좋은 음식이 많다.
+4. 포천 카페는 넓고 주차장도 넓다. 서울 카페처럼 자리 찾느라 고생할 일이 없다.
 
 ## Off limits
 
-- **Topics I do not post about:** {{나중에 추가}}
-- **Clients, numbers or names I cannot say publicly:** {{나중에 추가}}
+- **Topics I do not post about:** 정치, 종교, 사생활
+- **Clients, numbers or names I cannot say publicly:** 사생활 보호: 사는 동네의 정확한 위치, 집, 가족 정보는 드러내지 않는다.
 - **Claims I am not allowed to make:** 협찬을 받은 게시물은 반드시 "광고/협찬"이라고 표시한다.
 
 ## Proof I can use
 
-- 포천 현지에 사는 로컬이라는 점 (직접 다녀온 곳만 소개)
-- {{숫자나 경험 추가: 예) 다녀온 곳 개수, 포천에 산 기간}}
+- 포천살이 3년 차 로컬 (직접 다녀온 곳만 소개)
+- 리트리버와 5년째 함께 사는 중 → 반려견 동반 가능 여부를 직접 확인해 줄 수 있음
+- 이 밖의 숫자(가격, 거리, 소요 시간 등)는 사용자가 알려 준 것만 쓴다. 모르면 {{your number}}로 비워 둔다.
 
 ## The ask
 
-- **My keyword CTA, if I use one:** {{나중에 추가}}
-- **What the keyword sends them:** {{나중에 추가}}
-- **Where my link goes:** {{나중에 추가}}
+- **My keyword CTA, if I use one:** 아직 없음 (나중에 정하기. 예: '포천'이라고 댓글 달면 코스 정리본 보내 주기)
+- **What the keyword sends them:** 아직 없음
+- **Where my link goes:** 아직 없음
