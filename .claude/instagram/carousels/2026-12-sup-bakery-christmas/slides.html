@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><style>
+@font-face{font-family:P;src:url(Pretendard-Medium.otf);font-weight:500}
+@font-face{font-family:P;src:url(Pretendard-Bold.otf);font-weight:700}
+@font-face{font-family:P;src:url(Pretendard-ExtraBold.otf);font-weight:800}
+@font-face{font-family:P;src:url(Pretendard-Black.otf);font-weight:900}
+:root{--bg:#0d1322;--ink:#f6f4ee;--sub:#aab2c4;--acc:#c6f36b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333;font-family:P,sans-serif;color:var(--ink);word-break:keep-all}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--bg);
+ background-image:radial-gradient(circle at 80% 8%,rgba(198,243,107,.10),transparent 38%),radial-gradient(circle at 10% 95%,rgba(198,243,107,.07),transparent 40%);
+ padding:150px 120px 170px;display:flex;flex-direction:column;justify-content:center}
+.dot{position:absolute;border-radius:50%;background:var(--acc)}
+.tag{position:absolute;top:70px;left:120px;font-size:32px;font-weight:700;color:var(--bg);background:var(--acc);padding:8px 22px;border-radius:40px}
+.num{position:absolute;top:76px;right:120px;font-size:32px;font-weight:700;color:var(--sub)}
+.handle{position:absolute;bottom:70px;left:120px;font-size:32px;font-weight:700;color:var(--sub)}
+.src{position:absolute;bottom:72px;right:120px;font-size:32px;font-weight:500;color:#6f7890}
+.swipe{position:absolute;bottom:70px;right:120px;font-size:34px;font-weight:800;color:var(--acc)}
+h1{font-size:120px;font-weight:900;line-height:1.18;letter-spacing:-3px}
+h2{font-size:84px;font-weight:900;line-height:1.22;letter-spacing:-2px;margin-bottom:56px}
+.hl{background:var(--acc);color:var(--bg);padding:0 18px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.acc{color:var(--acc)}
+p{font-size:46px;font-weight:500;line-height:1.55;color:var(--ink)}
+.promise{font-size:46px;font-weight:700;color:var(--sub);margin-top:56px;line-height:1.45}
+ul{list-style:none}
+li{font-size:50px;font-weight:700;line-height:1.35;padding:26px 0;border-bottom:2px solid rgba(255,255,255,.12);display:flex;gap:28px;align-items:baseline}
+li:last-child{border-bottom:none}
+li b{color:var(--acc);font-weight:900;min-width:70px}
+.bar{margin:22px 0 38px}
+.bar .lab{font-size:44px;font-weight:700;display:flex;justify-content:space-between}
+.bar .lab span{color:var(--acc);font-weight:900}
+.bar .track{height:30px;border-radius:15px;background:rgba(255,255,255,.10);margin-top:16px}
+.bar .fill{height:100%;border-radius:15px;background:var(--acc)}
+.recap li{font-size:44px;padding:20px 0}
+.recap li b{min-width:190px;font-size:40px}
+.big{font-size:150px;font-weight:900;color:var(--acc);line-height:1;letter-spacing:-4px;margin-bottom:30px}
+</style></head><body>
+
+<section id="s1" aria-label="12월엔 밤 10시까지 여는 포천 숲속의제빵소 크리스마스 정원 방문 가이드 표지">
+ <div class="dot" style="width:22px;height:22px;top:240px;right:200px;opacity:.9"></div>
+ <div class="dot" style="width:12px;height:12px;top:330px;right:310px;opacity:.6"></div>
+ <div class="dot" style="width:34px;height:34px;top:420px;right:150px;opacity:.35"></div>
+ <div class="dot" style="width:14px;height:14px;top:1020px;left:860px;opacity:.5"></div>
+ <div class="tag">포천 · 숲속의제빵소</div><div class="num">1/9</div>
+ <h1>12월엔<br><span class="hl">밤 10시까지</span><br>숲속 크리스마스</h1>
+ <div class="promise">6m 트리 정원, 주말에 가기 전<br>이것만 보고 가세요</div>
+ <div class="handle">@yami.weekend</div><div class="swipe">넘겨 보세요 →</div>
+</section>
+
+<section id="s2"><div class="tag">포천 · 숲속의제빵소</div><div class="num">2/9</div>
+ <h2>트리 불빛은<br><span class="hl">해 진 뒤</span>가 진짜예요</h2>
+ <p>12월 주말엔 밤 10시까지 열어요.<br>해 지고 나서도 여유 있게<br>정원을 걸을 수 있어요.</p>
+ <div class="handle">@yami.weekend</div><div class="src">가게 공지 12/1</div>
+</section>
+
+<section id="s3"><div class="tag">포천 · 숲속의제빵소</div><div class="num">3/9</div>
+ <h2>연장 영업하는 날</h2>
+ <ul><li><b>①</b>12월 매주 토·일요일</li><li><b>②</b>12월 24일(목)·25일(금)·26일(토)</li></ul>
+ <p style="margin-top:50px">영업 <span class="acc"><strong>밤 10시까지</strong></span><br>라스트오더 <span class="acc"><strong>밤 9시 20분</strong></span></p>
+ <div class="handle">@yami.weekend</div><div class="src">가게 공지 12/1</div>
+</section>
+
+<section id="s4"><div class="tag">포천 · 숲속의제빵소</div><div class="num">4/9</div>
+ <div class="big">6m</div>
+ <h2>큰 트리 하나에<br>작은 트리 <span class="hl">24개</span></h2>
+ <p>가게 앞 정원이 통째로 크리스마스예요.<br>트리 사이로 산책로가 이어져요.</p>
+ <div class="handle">@yami.weekend</div><div class="src">가게 공지 12/1</div>
+</section>
+
+<section id="s5"><div class="tag">포천 · 숲속의제빵소</div><div class="num">5/9</div>
+ <h2>사진 찍을 곳<br><span class="hl">네 군데</span></h2>
+ <ul><li><b>①</b>6m 메인 트리 앞</li><li><b>②</b>트리 사이 산책로</li><li><b>③</b>나무 오두막</li><li><b>④</b>곰 인형 썰매</li></ul>
+ <div class="handle">@yami.weekend</div>
+</section>
+
+<section id="s6"><div class="tag">포천 · 숲속의제빵소</div><div class="num">6/9</div>
+ <h2>방문자 1위는<br>트리가 아니라 <span class="hl">빵</span></h2>
+ <div class="bar"><div class="lab">빵이 맛있어요<span>2,720</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+ <div class="bar"><div class="lab">커피가 맛있어요<span>1,340</span></div><div class="track"><div class="fill" style="width:49%"></div></div></div>
+ <div class="bar"><div class="lab">인테리어가 멋져요<span>1,080</span></div><div class="track"><div class="fill" style="width:40%"></div></div></div>
+ <div class="handle">@yami.weekend</div><div class="src">네이버 방문자 리뷰 12/8</div>
+</section>
+
+<section id="s7"><div class="tag">포천 · 숲속의제빵소</div><div class="num">7/9</div>
+ <div class="big">767표</div>
+ <h2>"주차하기 편해요"</h2>
+ <p>포천 카페가 좋은 이유 하나,<br>넓은 주차장이에요.<br>주말 나들이도 차 걱정은 덜어요.</p>
+ <div class="handle">@yami.weekend</div><div class="src">네이버 방문자 리뷰 12/8</div>
+</section>
+
+<section id="s8" class="recap"><div class="tag">포천 · 숲속의제빵소</div><div class="num">8/9</div>
+ <h2>저장용 <span class="hl">한 장 요약</span></h2>
+ <ul><li><b>언제</b>12월 토·일, 24·25·26일</li><li><b>시간</b>밤 10시까지 (주문 9시 20분)</li><li><b>볼 것</b>6m 트리 + 트리 24개</li><li><b>사진</b>메인 트리, 산책로, 오두막, 썰매</li><li><b>먹을 것</b>빵이 리뷰 1위</li><li><b>주차</b>편하다는 리뷰 767표</li></ul>
+ <div class="handle">@yami.weekend</div>
+</section>
+
+<section id="s9"><div class="tag">포천 · 숲속의제빵소</div><div class="num">9/9</div>
+ <h1 style="font-size:104px">주말에 꺼내 보게<br><span class="hl">저장</span>해 두세요</h1>
+ <div class="promise">위치는 프로필 링크 지도에<br>모아 뒀어요</div>
+ <p style="margin-top:80px;font-size:56px;font-weight:900;color:var(--acc)">@yami.weekend</p>
+ <div class="dot" style="width:20px;height:20px;top:260px;right:220px;opacity:.8"></div>
+ <div class="dot" style="width:36px;height:36px;top:360px;right:140px;opacity:.3"></div>
+</section>
+</body></html>
