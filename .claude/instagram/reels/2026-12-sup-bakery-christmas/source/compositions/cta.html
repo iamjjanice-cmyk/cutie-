@@ -1,0 +1,29 @@
+<template>
+  <style>
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Medium.otf');font-weight:500}
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Bold.otf');font-weight:700}
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Black.otf');font-weight:900}
+#root{position:absolute;inset:0;font-family:'Pretendard',sans-serif;color:var(--ink,#f6f4ee);word-break:keep-all}
+.wrap{position:absolute;left:120px;top:420px;width:660px}
+.hl{background:#c6f36b;color:#0d1322;padding:0 16px;border-radius:14px;display:inline-block}
+.acc{color:#c6f36b}
+.src{position:absolute;left:120px;top:1190px;font-size:30px;font-weight:500;color:#7c869d}
+#cta-h{font-size:104px;font-weight:900;line-height:1.22;letter-spacing:-3px}
+#cta-sub{margin-top:48px;font-size:46px;font-weight:700;color:#aab2c4;line-height:1.45}
+#cta-handle{margin-top:70px;font-size:56px;font-weight:900;color:#c6f36b}
+  </style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+    <div class="wrap">
+      <div id="cta-h" class="clip" data-start="0" data-duration="2.6">주말 전에<br><span class="hl">저장</span>해 두세요</div>
+      <div id="cta-sub" class="clip" data-start="0" data-duration="2.6">위치는 프로필 링크<br>지도에 모아 뒀어요</div>
+      <div id="cta-handle" class="clip" data-start="0" data-duration="2.6" data-var-text="handle">@yami.weekend</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cta-h", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#cta-sub", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.2);
+    tl.fromTo("#cta-handle", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.35);
+    window.__timelines["cta"] = tl;
+  </script>
+</template>

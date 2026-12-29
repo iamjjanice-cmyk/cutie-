@@ -1,0 +1,25 @@
+<template>
+  <style>
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Medium.otf');font-weight:500}
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Bold.otf');font-weight:700}
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Black.otf');font-weight:900}
+#root{position:absolute;inset:0;font-family:'Pretendard',sans-serif;color:var(--ink,#f6f4ee);word-break:keep-all}
+.wrap{position:absolute;left:120px;top:420px;width:660px}
+.hl{background:#c6f36b;color:#0d1322;padding:0 16px;border-radius:14px;display:inline-block}
+.acc{color:#c6f36b}
+.src{position:absolute;left:120px;top:1190px;font-size:30px;font-weight:500;color:#7c869d}
+#hook-h{font-size:104px;font-weight:900;line-height:1.22;letter-spacing:-3px}
+#hook-sub{margin-top:48px;font-size:46px;font-weight:700;color:#aab2c4;line-height:1.45}
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div class="wrap">
+      <div id="hook-h" class="clip" data-start="0" data-duration="1.9">12월엔<br><span class="hl">밤 10시까지</span><br>숲속 크리스마스</div>
+      <div id="hook-sub" class="clip" data-start="0" data-duration="1.9">6m 트리 정원,<br>주말에 가기 전에</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hook-h", { scale: 1 }, { scale: 1.04, duration: 1.8499999999999999, ease: "none", transformOrigin: "0% 50%" }, 0);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

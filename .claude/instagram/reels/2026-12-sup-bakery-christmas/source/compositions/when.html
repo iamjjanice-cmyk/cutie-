@@ -1,0 +1,30 @@
+<template>
+  <style>
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Medium.otf');font-weight:500}
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Bold.otf');font-weight:700}
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Black.otf');font-weight:900}
+#root{position:absolute;inset:0;font-family:'Pretendard',sans-serif;color:var(--ink,#f6f4ee);word-break:keep-all}
+.wrap{position:absolute;left:120px;top:420px;width:660px}
+.hl{background:#c6f36b;color:#0d1322;padding:0 16px;border-radius:14px;display:inline-block}
+.acc{color:#c6f36b}
+.src{position:absolute;left:120px;top:1190px;font-size:30px;font-weight:500;color:#7c869d}
+#when-k{font-size:40px;font-weight:700}
+#when-h{margin-top:28px;font-size:100px;font-weight:900;line-height:1.2;letter-spacing:-3px}
+#when-sub{margin-top:52px;font-size:48px;font-weight:700;line-height:1.5}
+  </style>
+  <div id="root" data-composition-id="when" data-width="1080" data-height="1920">
+    <div class="wrap">
+      <div id="when-k" class="clip acc" data-start="0" data-duration="1.9">연장 영업하는 날</div>
+      <div id="when-h" class="clip" data-start="0" data-duration="1.9">12월 토·일<br><span class="hl">24·25·26일</span></div>
+      <div id="when-sub" class="clip" data-start="0" data-duration="1.9">밤 <span class="acc">10시</span>까지<br>주문은 <span class="acc">9시 20분</span>까지</div>
+    </div>
+    <div id="when-src" class="clip src" data-start="0" data-duration="1.9">가게 공지 12/1</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#when-k", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#when-h", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.08);
+    tl.fromTo("#when-sub", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.22);
+    window.__timelines["when"] = tl;
+  </script>
+</template>

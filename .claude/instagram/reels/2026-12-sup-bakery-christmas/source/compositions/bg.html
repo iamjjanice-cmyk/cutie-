@@ -1,0 +1,51 @@
+<template>
+  <style>
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Medium.otf');font-weight:500}
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Bold.otf');font-weight:700}
+@font-face{font-family:'Pretendard';src:url('assets/fonts/Pretendard-Black.otf');font-weight:900}
+#root{position:absolute;inset:0;font-family:'Pretendard',sans-serif;color:var(--ink,#f6f4ee);word-break:keep-all}
+.wrap{position:absolute;left:120px;top:420px;width:660px}
+.hl{background:#c6f36b;color:#0d1322;padding:0 16px;border-radius:14px;display:inline-block}
+.acc{color:#c6f36b}
+.src{position:absolute;left:120px;top:1190px;font-size:30px;font-weight:500;color:#7c869d}
+.ground{position:absolute;inset:0;background:#0d1322;background-image:radial-gradient(circle at 82% 14%,rgba(198,243,107,.14),transparent 40%),radial-gradient(circle at 10% 88%,rgba(198,243,107,.10),transparent 42%)}
+.dot{position:absolute;border-radius:50%;background:#c6f36b}
+#bg-tag{position:absolute;left:120px;top:300px;font-size:34px;font-weight:700;color:#0d1322;background:#c6f36b;padding:8px 24px;border-radius:40px}
+  </style>
+  <div id="root" data-composition-id="bg" data-width="1080" data-height="1920">
+    <div class="ground"></div>
+    <div id="bg-dot0" class="dot" style="left:371px;top:428px;width:26px;height:26px;opacity:0.18"></div>
+    <div id="bg-dot1" class="dot" style="left:880px;top:1217px;width:10px;height:10px;opacity:0.4"></div>
+    <div id="bg-dot2" class="dot" style="left:99px;top:1159px;width:14px;height:14px;opacity:0.18"></div>
+    <div id="bg-dot3" class="dot" style="left:484px;top:976px;width:10px;height:10px;opacity:0.28"></div>
+    <div id="bg-dot4" class="dot" style="left:604px;top:989px;width:10px;height:10px;opacity:0.18"></div>
+    <div id="bg-dot5" class="dot" style="left:685px;top:1404px;width:40px;height:40px;opacity:0.18"></div>
+    <div id="bg-dot6" class="dot" style="left:639px;top:932px;width:10px;height:10px;opacity:0.28"></div>
+    <div id="bg-dot7" class="dot" style="left:610px;top:392px;width:18px;height:18px;opacity:0.6"></div>
+    <div id="bg-dot8" class="dot" style="left:593px;top:361px;width:40px;height:40px;opacity:0.4"></div>
+    <div id="bg-dot9" class="dot" style="left:875px;top:1516px;width:14px;height:14px;opacity:0.18"></div>
+    <div id="bg-dot10" class="dot" style="left:624px;top:1428px;width:14px;height:14px;opacity:0.4"></div>
+    <div id="bg-dot11" class="dot" style="left:600px;top:1578px;width:10px;height:10px;opacity:0.18"></div>
+    <div id="bg-dot12" class="dot" style="left:250px;top:1136px;width:40px;height:40px;opacity:0.6"></div>
+    <div id="bg-dot13" class="dot" style="left:516px;top:1319px;width:26px;height:26px;opacity:0.4"></div>
+    <div id="bg-tag" class="clip" data-start="0" data-duration="10" data-var-text="tag">포천 · 숲속의제빵소</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#bg-dot0", { y: 0 }, { y: -49, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot1", { y: 0 }, { y: -114, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot2", { y: 0 }, { y: -51, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot3", { y: 0 }, { y: -51, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot4", { y: 0 }, { y: -68, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot5", { y: 0 }, { y: -113, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot6", { y: 0 }, { y: -45, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot7", { y: 0 }, { y: -58, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot8", { y: 0 }, { y: -111, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot9", { y: 0 }, { y: -114, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot10", { y: 0 }, { y: -52, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot11", { y: 0 }, { y: -119, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot12", { y: 0 }, { y: -80, duration: 10, ease: "none" }, 0);
+    tl.fromTo("#bg-dot13", { y: 0 }, { y: -78, duration: 10, ease: "none" }, 0);
+    window.__timelines["bg"] = tl;
+  </script>
+</template>
