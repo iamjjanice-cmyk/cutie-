@@ -11,11 +11,18 @@
         "source": "github",
         "repo": "heydamir/unslop"
       }
+    },
+    "hyperframes": {
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      }
     }
   },
   "enabledPlugins": {
     "claude-code-setup@claude-plugins-official": true,
     "superpowers@claude-plugins-official": true,
-    "unslop@heydamir": true
+    "unslop@heydamir": true,
+    "hyperframes@hyperframes": true
   }
 }
