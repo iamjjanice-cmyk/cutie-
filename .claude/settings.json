@@ -17,12 +17,19 @@
         "source": "github",
         "repo": "heygen-com/hyperframes"
       }
+    },
+    "lemolab": {
+      "source": {
+        "source": "github",
+        "repo": "lemomo-ai/lemo-opuscar"
+      }
     }
   },
   "enabledPlugins": {
     "claude-code-setup@claude-plugins-official": true,
     "superpowers@claude-plugins-official": true,
     "unslop@heydamir": true,
-    "hyperframes@hyperframes": true
+    "hyperframes@hyperframes": true,
+    "lemo-opuscar@lemolab": true
   }
 }
