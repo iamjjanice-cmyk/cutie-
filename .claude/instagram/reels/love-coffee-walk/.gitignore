@@ -1,0 +1,5 @@
+src/out/
+src/fonts/src/
+src/voice/out/.cache/
+src/.meas.wav
+src/mix.wav

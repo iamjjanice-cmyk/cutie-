@@ -1,0 +1,25 @@
+러브와 나의 새벽 산책 (Neon Tubes) · 쓴 재료와 출처
+
+## 코드
+- 네온관 엔진(film.js의 관 그리기, gl.js 셰이더, lib.js, tools/sdf.py, tools/glyph_check.py, audio.py의 합성기 함수)은
+  Lemo-Opuscar 라이브러리(github.com/lemomo-ai/lemo-opuscar)의 Neon Tubes 데모 코드(MIT 라이선스)를 바탕으로 고쳐 썼다.
+  tools/tts_edge.py는 같은 라이브러리의 core/tts/tts_zh.py(MIT)에 프록시 사용만 더한 사본.
+- 이야기, 거리, 간판, 러브 포즈(tools/art.py), 네온 한글(tools/glyphs_build.py), 시간표·카메라·음악 편곡은 이 영상을 위해 새로 만들었다.
+
+## 글꼴 (SIL Open Font License 1.1, 라이선스 전문: src/fonts/OFL-NotoSansKR.txt)
+- Noto Sans KR: Google / Adobe, https://github.com/google/fonts/tree/main/ofl/notosanskr
+  build.sh가 가변 글꼴을 fonts/src/에 받는다. 화면의 '산책', '커피'는 글꼴로 찍은 글자가 아니라, 이 글꼴의 뼈대 위에
+  손으로 놓은 네온관 중심선이다 (tools/glyphs_build.py, 확인은 tools/glyph_check.py). 영상 안에 글꼴 파일은 쓰지 않는다.
+- 라틴 대문자(HOME, COFFEE)의 관 모양은 Lemo-Opuscar 데모의 glyphs.json(MIT)에서 왔다.
+
+## 소리
+- 내레이션: Microsoft Edge 온라인 음성(edge-tts 라이브러리, 목소리 ko-KR-SunHiNeural). 마이크로소프트의 서비스라서,
+  상업적으로(협찬, 수익화) 쓰기 전에 마이크로소프트의 이용 약관을 직접 확인해야 한다.
+- 음악과 효과음, 새소리: 샘플이나 녹음 없이 audio.py에서 numpy / scipy로 합성.
+
+## 그림
+- 사진, 외부 3D 모델, AI 생성 이미지 없음. 벽, 가게, 간판, 러브, 목줄은 모두 코드로 그렸다 (Canvas 2D + WebGL2).
+
+## 사실
+- 가스 색, 코팅, 관 굵기, 간판 구조는 실제 네온 제작 방식을 따랐다 (출처: FACTS.md).
+- 꾸며 낸 것: 거리, 간판, 러브의 동작. 러브라는 이름과 래브라도라는 설정은 사용자의 이야기에서 왔다.
